@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Status - {{ name }} | FindAServer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 min-h-screen">
+
+<div class="container mx-auto px-4 py-16">
+    <div class="max-w-6xl mx-auto">
+        <!-- Header -->
+        <div class="mb-8">
+            <h1 class="text-5xl font-bold bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 bg-clip-text text-transparent mb-2">
+                Server Status
+            </h1>
+            <p class="text-gray-600 text-lg">Welcome, <span class="font-semibold text-indigo-600">{{ name }}</span></p>
+        </div>
+
+        <!-- Status Overview -->
+        <div class="grid md:grid-cols-3 gap-6 mb-8">
+            <!-- Total Servers -->
+            <div class="bg-white rounded-xl shadow-lg p-6 border-t-4 border-blue-500">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <p class="text-gray-600 text-sm mb-1">Total Servers</p>
+                        <p class="text-3xl font-bold text-gray-800">3</p>
+                    </div>
+                    <div class="text-4xl">🖥️</div>
+                </div>
+            </div>
+
+            <!-- Online Servers -->
+            <div class="bg-white rounded-xl shadow-lg p-6 border-t-4 border-green-500">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <p class="text-gray-600 text-sm mb-1">Online</p>
+                        <p class="text-3xl font-bold text-green-600">2</p>
+                    </div>
+                    <div class="text-4xl">✅</div>
+                </div>
+            </div>
+
+            <!-- Maintenance -->
+            <div class="bg-white rounded-xl shadow-lg p-6 border-t-4 border-yellow-500">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <p class="text-gray-600 text-sm mb-1">Maintenance</p>
+                        <p class="text-3xl font-bold text-yellow-600">1</p>
+                    </div>
+                    <div class="text-4xl">⚠️</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Detailed Status Table -->
+        <div class="bg-white rounded-xl shadow-lg p-6 mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6">Server Status Details</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full">
+                    <thead>
+                        <tr class="border-b-2 border-gray-200">
+                            <th class="text-left py-3 px-4 font-semibold text-gray-700">Server Name</th>
+                            <th class="text-left py-3 px-4 font-semibold text-gray-700">Status</th>
+                            <th class="text-left py-3 px-4 font-semibold text-gray-700">Uptime</th>
+                            <th class="text-left py-3 px-4 font-semibold text-gray-700">CPU</th>
+                            <th class="text-left py-3 px-4 font-semibold text-gray-700">Memory</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-gray-100 hover:bg-gray-50">
+                            <td class="py-3 px-4 font-semibold">NaughtyMC</td>
+                            <td class="py-3 px-4">
+                                <span class="px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm font-semibold">Online</span>
+                            </td>
+                            <td class="py-3 px-4 text-gray-600">99.9%</td>
+                            <td class="py-3 px-4 text-gray-600">45%</td>
+                            <td class="py-3 px-4 text-gray-600">62%</td>
+                        </tr>
+                        <tr class="border-b border-gray-100 hover:bg-gray-50">
+                            <td class="py-3 px-4 font-semibold">WebServer-01</td>
+                            <td class="py-3 px-4">
+                                <span class="px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm font-semibold">Online</span>
+                            </td>
+                            <td class="py-3 px-4 text-gray-600">99.8%</td>
+                            <td class="py-3 px-4 text-gray-600">32%</td>
+                            <td class="py-3 px-4 text-gray-600">48%</td>
+                        </tr>
+                        <tr class="border-b border-gray-100 hover:bg-gray-50">
+                            <td class="py-3 px-4 font-semibold">DB-Server</td>
+                            <td class="py-3 px-4">
+                                <span class="px-3 py-1 bg-yellow-100 text-yellow-800 rounded-full text-sm font-semibold">Maintenance</span>
+                            </td>
+                            <td class="py-3 px-4 text-gray-600">-</td>
+                            <td class="py-3 px-4 text-gray-600">-</td>
+                            <td class="py-3 px-4 text-gray-600">-</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-wrap gap-4">
+            <a href="/" class="px-6 py-3 bg-gradient-to-r from-blue-500 to-indigo-500 text-white rounded-lg font-semibold hover:from-blue-600 hover:to-indigo-600 transform hover:scale-105 transition-all shadow-lg">
+                ← Back to Home
+            </a>
+            <a href="/user/{{ name }}" class="px-6 py-3 bg-gradient-to-r from-purple-500 to-pink-500 text-white rounded-lg font-semibold hover:from-purple-600 hover:to-pink-600 transform hover:scale-105 transition-all shadow-lg">
+                User Dashboard
+            </a>
+            <a href="/user/{{ name }}/servers" class="px-6 py-3 bg-gray-600 text-white rounded-lg font-semibold hover:bg-gray-700 transform hover:scale-105 transition-all shadow-lg">
+                View Servers
+            </a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

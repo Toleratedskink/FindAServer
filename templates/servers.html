@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Servers - {{ name }} | FindAServer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 min-h-screen">
+
+<div class="container mx-auto px-4 py-16">
+    <div class="max-w-6xl mx-auto">
+        <!-- Header -->
+        <div class="mb-8">
+            <h1 class="text-5xl font-bold bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 bg-clip-text text-transparent mb-2">
+                Servers
+            </h1>
+            <p class="text-gray-600 text-lg">Welcome, <span class="font-semibold text-indigo-600">{{ name }}</span></p>
+        </div>
+
+        <!-- Server Cards -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+            <!-- Server Card 1 -->
+            <div class="bg-white rounded-xl shadow-lg p-6 transform transition-all hover:scale-105 hover:shadow-2xl border-t-4 border-blue-500">
+                <div class="flex items-center justify-between mb-4">
+                    <h3 class="text-2xl font-bold text-gray-800">NaughtyMC</h3>
+                    <span class="px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm font-semibold">Online</span>
+                </div>
+                <div class="space-y-2 mb-4">
+                    <p class="text-gray-600"><span class="font-semibold">IP:</span> 192.168.1.100</p>
+                    <p class="text-gray-600"><span class="font-semibold">Port:</span> 25565</p>
+                    <p class="text-gray-600"><span class="font-semibold">Type:</span> Minecraft</p>
+                </div>
+                <div class="flex gap-2">
+                    <button class="flex-1 px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition-colors font-semibold">
+                        Manage
+                    </button>
+                    <button class="flex-1 px-4 py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-gray-300 transition-colors font-semibold">
+                        Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Server Card 2 -->
+            <div class="bg-white rounded-xl shadow-lg p-6 transform transition-all hover:scale-105 hover:shadow-2xl border-t-4 border-indigo-500">
+                <div class="flex items-center justify-between mb-4">
+                    <h3 class="text-2xl font-bold text-gray-800">WebServer-01</h3>
+                    <span class="px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm font-semibold">Online</span>
+                </div>
+                <div class="space-y-2 mb-4">
+                    <p class="text-gray-600"><span class="font-semibold">IP:</span> 192.168.1.101</p>
+                    <p class="text-gray-600"><span class="font-semibold">Port:</span> 80/443</p>
+                    <p class="text-gray-600"><span class="font-semibold">Type:</span> Web Server</p>
+                </div>
+                <div class="flex gap-2">
+                    <button class="flex-1 px-4 py-2 bg-indigo-500 text-white rounded-lg hover:bg-indigo-600 transition-colors font-semibold">
+                        Manage
+                    </button>
+                    <button class="flex-1 px-4 py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-gray-300 transition-colors font-semibold">
+                        Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Server Card 3 -->
+            <div class="bg-white rounded-xl shadow-lg p-6 transform transition-all hover:scale-105 hover:shadow-2xl border-t-4 border-purple-500">
+                <div class="flex items-center justify-between mb-4">
+                    <h3 class="text-2xl font-bold text-gray-800">DB-Server</h3>
+                    <span class="px-3 py-1 bg-yellow-100 text-yellow-800 rounded-full text-sm font-semibold">Maintenance</span>
+                </div>
+                <div class="space-y-2 mb-4">
+                    <p class="text-gray-600"><span class="font-semibold">IP:</span> 192.168.1.102</p>
+                    <p class="text-gray-600"><span class="font-semibold">Port:</span> 3306</p>
+                    <p class="text-gray-600"><span class="font-semibold">Type:</span> Database</p>
+                </div>
+                <div class="flex gap-2">
+                    <button class="flex-1 px-4 py-2 bg-purple-500 text-white rounded-lg hover:bg-purple-600 transition-colors font-semibold">
+                        Manage
+                    </button>
+                    <button class="flex-1 px-4 py-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-gray-300 transition-colors font-semibold">
+                        Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-wrap gap-4">
+            <a href="/" class="px-6 py-3 bg-gradient-to-r from-blue-500 to-indigo-500 text-white rounded-lg font-semibold hover:from-blue-600 hover:to-indigo-600 transform hover:scale-105 transition-all shadow-lg">
+                ← Back to Home
+            </a>
+            <a href="/user/{{ name }}" class="px-6 py-3 bg-gradient-to-r from-purple-500 to-pink-500 text-white rounded-lg font-semibold hover:from-purple-600 hover:to-pink-600 transform hover:scale-105 transition-all shadow-lg">
+                User Dashboard
+            </a>
+            <a href="/user/{{ name }}/status" class="px-6 py-3 bg-gray-600 text-white rounded-lg font-semibold hover:bg-gray-700 transform hover:scale-105 transition-all shadow-lg">
+                View Status
+            </a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
